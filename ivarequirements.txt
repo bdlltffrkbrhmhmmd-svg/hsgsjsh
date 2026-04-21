@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface Design</title>
+    <style>
+        /* التنسيقات العامة */
+        body {
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .main-container {
+            background-color: white;
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+            border: 1px solid #eee;
+        }
+
+        /* أيقونة الملف الشخصي العلوي */
+        .profile-header {
+            margin-bottom: 40px;
+        }
+        
+        .profile-icon {
+            width: 120px;
+            height: 80px;
+            display: inline-block;
+            border: 6px solid #1a73e8;
+            border-radius: 40% 40% 50% 50%;
+            position: relative;
+        }
+
+        .profile-icon::before {
+            content: '';
+            width: 50px;
+            height: 50px;
+            border: 6px solid #1a73e8;
+            border-radius: 50%;
+            position: absolute;
+            top: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* تصميم الفقاعات */
+        .bubble-btn {
+            display: block;
+            width: 85%;
+            margin: 15px auto;
+            padding: 14px;
+            border-radius: 50px;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #000;
+            position: relative;
+            transition: transform 0.2s ease;
+        }
+
+        .bubble-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* ذيل الفقاعة السفلي */
+        .bubble-btn::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            right: 40px;
+            border-left: 12px solid transparent;
+            border-right: 12px solid transparent;
+        }
+
+        /* الألوان */
+        .red-btn { 
+            background-color: #cc0000; 
+        }
+        .red-btn::after { border-top: 15px solid #cc0000; }
+
+        .yellow-btn { 
+            background-color: #ffbf00; 
+        }
+        .yellow-btn::after { border-top: 15px solid #ffbf00; }
+
+        .green-btn { 
+            background-color: #2e5d1c; 
+        }
+        .green-btn::after { border-top: 15px solid #2e5d1c; }
+
+        /* النصوص السفلية */
+        .info-section {
+            margin-top: 30px;
+            color: #004a99;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        .info-section p {
+            margin: 5px 0;
+        }
+
+        .bold-text {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="profile-header">
+            <div class="profile-icon"></div>
+        </div>
+
+        <a href="#" class="bubble-btn red-btn">
+            🎩 قناة الرسمية 🎩
+        </a>
+
+        <a href="#" class="bubble-btn yellow-btn">
+            💬 مجموعة الرسمية 💬
+        </a>
+
+        <a href="#" class="bubble-btn green-btn">
+            😈 توصل مع مطور 😈
+        </a>
+
+        <div class="info-section">
+            <p>سلام عليكم ورحمة الله</p>
+            <p>صلى وسلم وبارك على سيدنا محمد</p>
+            <p class="bold-text">ساعات العمل</p>
+            <p>من 6 صباحاً</p>
+            <p>لي 10 مساءً</p>
+            <p>وعليكم السلام</p>
+        </div>
+    </div>
+
+</body>
+</html>
